@@ -1,0 +1,9 @@
+# Lake build output
+/.lake
+
+# Claude Code session files
+/.claude
+
+# OS junk
+Thumbs.db
+.DS_Store
